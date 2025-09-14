@@ -1,0 +1,57 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Top Banner -->
+  <path d="M10 15 Q60 5 110 15" stroke="#2E7D32" stroke-width="8" fill="none"/>
+  <text x="60" y="12" text-anchor="middle" font-size="6" fill="white" font-weight="bold">PLATEAU STATE UNIVERSITY</text>
+  <text x="60" y="18" text-anchor="middle" font-size="4" fill="white" font-weight="bold">BOKKOS</text>
+  
+  <!-- Main Shield -->
+  <path d="M20 25 L20 85 Q60 95 100 85 L100 25 Q60 15 20 25 Z" fill="#1A1A1A" stroke="#C0C0C0" stroke-width="1"/>
+  
+  <!-- Upper Section - Conical Shape -->
+  <path d="M45 30 L75 30 L60 45 Z" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+  <line x1="50" y1="40" x2="70" y2="40" stroke="#D32F2F" stroke-width="2"/>
+  
+  <!-- Middle Section - Landscape Panel -->
+  <rect x="30" y="50" width="60" height="25" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+  
+  <!-- Sky -->
+  <rect x="30" y="50" width="60" height="10" fill="#87CEEB"/>
+  
+  <!-- Ground -->
+  <rect x="30" y="60" width="60" height="15" fill="#4CAF50"/>
+  
+  <!-- Stacked Rocks -->
+  <ellipse cx="60" cy="68" rx="8" ry="4" fill="#8D6E63"/>
+  <ellipse cx="60" cy="72" rx="12" ry="6" fill="#6D4C41"/>
+  <ellipse cx="60" cy="78" rx="16" ry="8" fill="#5D4037"/>
+  
+  <!-- Established Text -->
+  <text x="60" y="66" text-anchor="middle" font-size="3" fill="#1A1A1A" font-weight="bold">Established 2005</text>
+  
+  <!-- Left Torch -->
+  <rect x="15" y="55" width="3" height="20" fill="#C0C0C0"/>
+  <rect x="16" y="60" width="1" height="2" fill="#8D6E63"/>
+  <rect x="16" y="65" width="1" height="2" fill="#8D6E63"/>
+  <path d="M15 55 L18 55 L16 50 Z" fill="#FF9800"/>
+  <path d="M16 50 L17 50 L16 48 Z" fill="#FFC107"/>
+  
+  <!-- Right Torch -->
+  <rect x="102" y="55" width="3" height="20" fill="#C0C0C0"/>
+  <rect x="103" y="60" width="1" height="2" fill="#8D6E63"/>
+  <rect x="103" y="65" width="1" height="2" fill="#8D6E63"/>
+  <path d="M102 55 L105 55 L103 50 Z" fill="#FF9800"/>
+  <path d="M103 50 L104 50 L103 48 Z" fill="#FFC107"/>
+  
+  <!-- Bottom Banner -->
+  <path d="M10 85 Q60 95 110 85" stroke="#2E7D32" stroke-width="8" fill="none"/>
+  <text x="60" y="92" text-anchor="middle" font-size="5" fill="white" font-weight="bold">Knowledge Diligence Integrity</text>
+</svg>
+
+
+
+
+
+
+
+
+
